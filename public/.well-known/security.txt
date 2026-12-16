@@ -1,0 +1,4 @@
+Contact: mailto:contact@yamada-lab.co.jp
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: ja, en
+Canonical: https://www.yamada-lab.co.jp/.well-known/security.txt
