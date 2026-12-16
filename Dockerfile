@@ -13,7 +13,7 @@ COPY . .
 RUN npm run build
 
 # ---- Stage 2: runtime ----
-FROM nginx:1.27-alpine
+FROM nginx:1.30-alpine
 COPY nginx/default.conf /etc/nginx/conf.d/default.conf
 COPY nginx/security-headers.conf /etc/nginx/snippets/security-headers.conf
 COPY --from=build /app/dist /usr/share/nginx/html
